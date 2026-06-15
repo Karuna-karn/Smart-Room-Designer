@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Room Designer</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<h1>🏠 Smart Room Designer</h1>
+<div class="container">
+<div class="sidebar">
+
+<h2>Furniture</h2>
+
+<button onclick="addItem('🛋️ Sofa')">🛋️ Sofa</button>
+<button onclick="addItem('🪑 Chair')">🪑 Chair</button>
+<button onclick="addItem('🛏️ Bed')">🛏️ Bed</button>
+<button onclick="addItem('🌱 Plant')">🌱 Plant</button>
+<button onclick="addItem('💡 Lamp')">💡 Lamp</button>
+<button onclick="addItem('📺 TV')">📺 TV</button>
+
+
+<h3>Room Color</h3>
+
+<input type="color" id="roomColor">
+
+
+<button onclick="saveRoom()">💾 Save</button>
+
+<button onclick="clearRoom()">🗑 Clear</button>
+
+<button onclick="downloadRoom()">⬇ Download</button>
+
+
+</div>
+
+<div class="room" id="room">
+
+<h2>My Room</h2>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
